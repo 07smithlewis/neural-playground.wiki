@@ -29,3 +29,5 @@ At the end of the simulation time, the fitness of each network is determined (Fu
 ### Readout
 
 The network on the left of the window shows the topology of the highest scoring agent in the current population. The bottom row of nodes are the network inputs, and the top row are the outputs. The colour of the connections shows the weight sign (Black = positive, Red = negative), and the opacity shows the weight magnitude (More opaque = stronger connection).
+
+Each agent is represented with an arrow pointing in the direction it is facing. Above the arrow are two bars showing the health (Red), and energy (Black) of the agent.
