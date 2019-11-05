@@ -1,16 +1,22 @@
 # List of projects and descriptions:
 
-## **NEAT.py**
+## NEAT.py
 
 An attempt at directly implementing the NEAT (Neuroevolution of Augmenting Topologies) algorithm laid out in a paper by Kenneth O. Stanley and Risto Miikkulainen 
 
 http://nn.cs.utexas.edu/downloads/papers/stanley.cec02.pdf
 
-## **Skirmish.py**
+## Skirmish.py
 
 An implementation of the above NEAT algorithm
 
+### Setup
+
 A number of agents are created in a 2D virtual space. Each agent is given an empty (No connections or hidden nodes) neural network to control its actions.
+
+### Readout
+
+The network on the left of the window shows the topology of the highest scoring agent in the current population. The bottom row of nodes are the network inputs, and the top row are the outputs. The colour of the connections shows the weight sign (Black = positive, Red = negative), and the opacity shows the weight magnitude (More opaque = stronger connection).
 
 **Network Inputs**: Vision (The area in front of the agent is split into sections based on angle, the inputs are equal to the number of agents within those sections. The agent is given separate vision for agents on its team, and agents on other teams.), agent health, agent energy (A resource the agent may use to move / attack)
 
@@ -23,3 +29,4 @@ Each generation the virtual space is simulated for a set amount of time. Things 
 **Actions that Decrease Score**: Attacking an agent from its team, Receiving damage from any source
 
 At the end of the simulation time, the fitness of each network is determined (Function of the Score), and the networks are mated together using the NEAT algorithm.
+
