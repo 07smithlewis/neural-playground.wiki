@@ -8,7 +8,7 @@ http://nn.cs.utexas.edu/downloads/papers/stanley.cec02.pdf
 
 ## Skirmish.py
 
-An implementation of the above NEAT algorithm
+An agent based machine learning team fighting simulation, implementing NEAT.py
 
 ### Setup
 
