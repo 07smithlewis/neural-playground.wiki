@@ -20,14 +20,16 @@ A number of agents are created in a 2D virtual space. Each agent is given an emp
 
 Each generation the virtual space is simulated for a set amount of time. Things the agents do in this time affect their Score. (A measure of how well they performed at the task I set them)
 
-**Actions that Increase Score**: Attacking an agent from another team
+**Actions that Increase Score**: Attacking an agent from another team, Killing an agent from another team
 
-**Actions that Decrease Score**: Attacking an agent from its team, Receiving damage from any source
+**Actions that Decrease Score**: Attacking an agent from its team, Receiving damage from any source, Death, Killing an agent from its team
 
 At the end of the simulation time, the fitness of each network is determined (Function of the Score), and the networks are mated together using the NEAT algorithm.
 
 ### Readout
 
 The network on the left of the window shows the topology of the highest scoring agent in the current population. The bottom row of nodes are the network inputs, and the top row are the outputs. The colour of the connections shows the weight sign (Black = positive, Red = negative), and the opacity shows the weight magnitude (More opaque = stronger connection).
+
+The graph at the bottom left shows the maximum score achieved in each generation, for the past X generations.
 
 Each agent is represented with an arrow pointing in the direction it is facing. Above the arrow are two bars showing the health (Red), and energy (Black) of the agent.
