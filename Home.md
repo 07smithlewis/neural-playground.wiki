@@ -40,7 +40,7 @@ The network on the left of the window shows the topology of the highest scoring 
 
 The graph at the bottom left shows the maximum score achieved in each generation, for the past X generations.
 
-Each agent is represented with an arrow pointing in the direction it is facing. Above the arrow are two bars showing the health (Red), and energy (Black) of the agent.
+Each agent is represented with an arrow pointing in the direction it is facing. Above the arrow are two bars showing the health (Red), and energy (Black) of the agent. When the agent is attacking a red dot appears on it. If the attack is damaging another agent a red line is drawn from the red dot to the agent being damaged.
 
 <p align="center"> 
 <img src="https://i.imgur.com/Uoa2zaE.png" alt="Agent">
